@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!--O link vai ser no css do projeto tbm, se quiserem criar outro pra deixar mais organizado falem no grupo-->
+        <link rel="stylesheet" href="../trabalho/projeto.css">
+        <link rel="apple-touch-icon" sizes="180x180" href="../favicon_io/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="../favicon_io/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="../favicon_io/favicon-16x16.png">
+        <link rel="manifest" href="../favicon_io/site.webmanifest">
+        <title>
+            MARYAN | cadastro e login
+        </title>
+    </head>
+    <body>
+        <section>
+            <p>Os campos que tem </p>
+            <form method="post" target="_blank">
+                <div>
+                    <label for="Nome">Nome</label>
+                    <input type="text" name="nome">
+                </div>
+                <div>
+                    <label for="email">E-mail*</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div>
+                    <label for="senha">Senha*</label>
+                    <input type="text" name="senha" minlength="8" required>
+                </div>
+                <input type="submit" value="cadastrar">
+                <input type="reset" value="limpar">
+            </form>
+        </section>
+    </body>
+</html>

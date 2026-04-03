@@ -1,0 +1,43 @@
+header {
+    background-color: rgb(21, 21, 193);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.logotopo {
+    width: 100px;
+}
+
+body {
+    background-color: darkorange;
+    margin: 0%;
+}
+
+.barra {
+    width: 800px;
+    height: 20px;
+    padding: 10px;
+}
+
+.promoções div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.promoções img {
+    width: 60%; 
+    height: auto;
+    align-content: center;
+}
+
+/*NÃO MECHER, DEU CERTO MAS ESQUECI PQ */
+.botões {
+    display: flex;
+    justify-content: space-around;
+    padding: 10 px;
+    align-items: center;
+    /*font-size: ; pra dps*/
+}
